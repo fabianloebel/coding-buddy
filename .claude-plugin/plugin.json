@@ -1,0 +1,6 @@
+{
+  "name": "coding-buddy",
+  "version": "0.1.0",
+  "description": "A lazy, language-agnostic smart manual for programming syntax and stdlib lookups. Saves answers as tagged notes in an Obsidian folder.",
+  "author": { "name": "fabian" }
+}

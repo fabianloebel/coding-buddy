@@ -1,0 +1,11 @@
+{
+  "name": "coding-buddy",
+  "owner": { "name": "fabianloebel" },
+  "plugins": [
+    {
+      "name": "coding-buddy",
+      "source": "./",
+      "description": "A lazy, language-agnostic smart manual: syntax and stdlib lookups saved as tagged Obsidian notes. It will not solve your problem."
+    }
+  ]
+}
