@@ -1,6 +1,11 @@
 {
   "name": "coding-buddy",
-  "owner": { "name": "fabianloebel" },
+  "owner": {
+    "name": "fabianloebel"
+  },
+  "metadata": {
+    "description": "coding-buddy: a smart-manual plugin for learning new programming languages with Obsidian notes."
+  },
   "plugins": [
     {
       "name": "coding-buddy",

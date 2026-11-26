@@ -17,4 +17,4 @@ s = "abc" + s
 
 **Gotcha:** in loops use `strings.Builder`; repeated `+` is O(n²).
 
-Related: [[Append to a string]]
+Related: [[rust/prepend-string|Rust: Prepend a string]]

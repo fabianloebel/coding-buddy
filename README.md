@@ -50,19 +50,24 @@ Ask it for an A\* implementation and it will decline. It offers the building blo
   Python equivalent: s = "abc" + s
   Gotcha: in loops, use strings.Builder. Repeated + is O(n²).
 
-  Saved: [[Prepend a string]]
+  Saved: [[go/prepend-string|Go: Prepend a string]]
 ```
 
 ## 🚀 Quick start
 
-Run inside Claude Code:
+**You need:**
+- [Claude Code](https://claude.com/claude-code)
+- [Obsidian](https://obsidian.md). The dictionary is designed as an Obsidian vault (or a folder inside one). Nested tags, `[[links]]`, backlinks and the graph view are how you browse it, so in a plain editor it's just a pile of files.
+- Optional: the [Dataview](https://github.com/blacksmithgu/obsidian-dataview) community plugin, for the overview page
+
+Then run inside Claude Code:
 
 ```text
 /plugin marketplace add fabianloebel/coding-buddy
 /plugin install coding-buddy@coding-buddy
 ```
 
-Then ask your first question. On the first run, coding-buddy asks where your notes should live and remembers the answer.
+Then ask your first question, starting with the language: `go: read a file line by line`. On the first run, coding-buddy asks where your notes should live. Point it at your Obsidian vault, or a folder inside it, and it remembers the answer.
 
 <details>
 <summary>Run from a local checkout instead</summary>
@@ -88,7 +93,7 @@ Each answer you look up becomes a note in your own reference. When the same ques
 
 ## 🗂 Your dictionary
 
-The notes are plain markdown in an Obsidian folder you choose. Folders are only used for languages:
+The dictionary is built for Obsidian. Folders are only used for languages:
 
 ```text
 coding-dictionary/
@@ -100,7 +105,7 @@ coding-dictionary/
 └── python/
 ```
 
-Structure comes from nested tags and links, not folders:
+Everything else is organised with Obsidian's own features, nested tags and `[[wiki-links]]`, not folders:
 
 ```yaml
 tags:
@@ -109,13 +114,13 @@ tags:
   - task/string-manipulation
 ```
 
-This works with Obsidian's tag pane, backlinks and graph view. Notes for the same thing in different languages link to each other.
+In Obsidian, the tag pane lets you browse by topic (`task/string-manipulation` across all languages), backlinks show related notes, and the graph view shows how notes for the same thing in different languages connect.
 
 | Command | What it does |
 |---|---|
-| *ask any lookup question* | Answers it and saves a note |
-| `/notes go string` | Searches notes by language, tag or keyword |
-| `/notes` | Shows how many notes each tag has |
+| `go: <question>` | Answers a lookup and saves a note. The language prefix (`rust:`, `zig:`, ...) reliably switches on the manual. |
+| `/coding-buddy:notes go string` | Searches notes by language, tag or keyword |
+| `/coding-buddy:notes` | Shows how many notes each tag has |
 
 > [!TIP]
 > Copy [`templates/Index.md`](templates/Index.md) into your dictionary for a [Dataview](https://github.com/blacksmithgu/obsidian-dataview) overview of all notes, grouped by topic, with a separate list of gotchas.
@@ -127,12 +132,12 @@ The plugin is only prompts. There is no code, server or API key.
 | File | Purpose |
 |---|---|
 | [`skills/manual/SKILL.md`](skills/manual/SKILL.md) | The rules: answer format, what to decline, the tag vocabulary |
-| [`commands/notes.md`](commands/notes.md) | The `/notes` search command |
+| [`commands/notes.md`](commands/notes.md) | The `/coding-buddy:notes` search command |
 | [`templates/note.md`](templates/note.md) | What a saved note looks like |
 
 Edit `SKILL.md` to make it stricter or friendlier, change your home language from Python, or add your own tags. To change the dictionary folder, delete `~/.config/coding-buddy/dictionary`.
 
-Your notes are ordinary files, so sync them with Obsidian Sync, git, Syncthing or anything else.
+Sync the vault between machines with Obsidian Sync, git, Syncthing or anything else.
 
 ## 🗺 Status
 

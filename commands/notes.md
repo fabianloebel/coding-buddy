@@ -1,5 +1,5 @@
 ---
-description: Search your coding dictionary by tags/keywords, e.g. /notes go string
+description: Search your coding dictionary by tags/keywords, e.g. /coding-buddy:notes go string
 argument-hint: [lang] [task or keywords...]
 ---
 
@@ -12,6 +12,6 @@ Search the coding dictionary for notes matching: $ARGUMENTS
    title/body (case-insensitive). With no arguments, list tag counts
    (languages, `task/` and `kind/` values).
 3. Output a compact list, one line per note:
-   `[[title]] (lang · kind · task): one-line summary`.
+   `[[<lang>/<slug>|<Lang>: <Title>]] (kind · task): one-line summary`.
    Max 20 results. Do not rewrite or explain the notes. If nothing matches,
    say so in one line.
